@@ -1,4 +1,5 @@
-const BASE = '/api/tasks';
+const API_URL = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
+const BASE = `${API_URL}/tasks`;
 
 async function handle(res) {
   if (!res.ok) {
